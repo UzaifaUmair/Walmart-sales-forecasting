@@ -21,3 +21,7 @@ Walmart sales dataset (included as Walmart.zip).
 
 ## Author
 Uzaifa Umair
+
+## Future Improvements
+- Compare the forecast with other models
+- Add interactive charts
